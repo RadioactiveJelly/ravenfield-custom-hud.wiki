@@ -10,3 +10,7 @@
 - [CustomHUD_Weapon](https://github.com/RadioactiveJelly/ravenfield-custom-hud/wiki/CustomHUD_Weapon)
 - [CustomHUD_QuickThrow](https://github.com/RadioactiveJelly/ravenfield-custom-hud/wiki/CustomHUD_QuickThrow)
 - [CustomHUD_SimpleCompass](https://github.com/RadioactiveJelly/ravenfield-custom-hud/wiki/CustomHUD_SimpleCompass)
+
+**Utility Scripts**
+-----
+- [WeaponHUD_Fader](https://github.com/RadioactiveJelly/ravenfield-custom-hud/wiki/WeaponHUD_Fader)
