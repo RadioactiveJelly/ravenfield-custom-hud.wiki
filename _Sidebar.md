@@ -1,5 +1,7 @@
 ### **[Home](https://github.com/RadioactiveJelly/ravenfield-custom-hud/wiki)**
 
+### **[Getting Started](https://github.com/RadioactiveJelly/ravenfield-custom-hud/wiki/Getting-Started)**
+
 **Main Scripts**
 -----
 - **[CustomHUD_Main](https://github.com/RadioactiveJelly/ravenfield-custom-hud/wiki/CustomHUD_Main)**
