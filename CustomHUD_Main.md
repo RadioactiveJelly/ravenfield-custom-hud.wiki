@@ -15,7 +15,7 @@ Targets
 Data Container
 ------
 The game object holding this script also needs a Data Container with two strings using these IDs:
-| Entry Name    | TargetType  | Default Value |
+| Entry Name    | EntryType | Default Value |
 | ------------- |:-------------:| -----:|
 | hudName       | String  | - |
 | hudVersion    | String  | - |
