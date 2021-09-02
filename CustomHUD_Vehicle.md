@@ -2,8 +2,6 @@ This script handles displaying the current player's vehicle name and vehicle HP.
 
 Targets
 -----
-  - **vehicleName(Text)**
-  - **vehicleHealth(Text)**
 
 | TargetName    | TargetType    | Required? |
 | ------------- |:-------------:| -----:|
