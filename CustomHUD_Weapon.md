@@ -2,12 +2,6 @@ This script handles updating the HUD elements for the current weapon's ammo, spa
 
 Targets
 -----
-  - **ammoText(Text)**
-  - **spareAmmoText(Text)**
-  - **heatText(Text)**
-  - **weaponName(Text)**
-  - **fireMode(Text)**
-  - **SightMode(Text)**
 
 | TargetName    | TargetType    | Required? |
 | ------------- |:-------------:| -----:|
