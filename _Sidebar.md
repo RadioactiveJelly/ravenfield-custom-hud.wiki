@@ -1,4 +1,4 @@
-[Home](https://github.com/RadioactiveJelly/ravenfield-custom-hud/wiki)
+**[Home](https://github.com/RadioactiveJelly/ravenfield-custom-hud/wiki)**
 
 Scripts
 -----
