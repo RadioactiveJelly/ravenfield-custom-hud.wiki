@@ -2,16 +2,22 @@ This script handles hiding the default HUD. This script also handles hiding the 
 
 Targets
 ------
-  - **canvas(Canvas)**
-  - WeaponHUD(GameObject)
-  - HealthBar(GameObject)
-  - VehicleHUD(GameObject)
-  - PlayerName(GameObject)
-  - SquadHUD(GameObject)
-  - HealthNumber(GameObject)
+| TargetName    | TargetType    | Required? |
+| ------------- |:-------------:| -----:|
+| WeaponHUD     | GameObject    |  Yes  |
+| HealthBar     | GameObject    |  No   |
+| VehicleHUD    | GameObject    |  No   |
+| PlayerName    | GameObject    |  No   |
+| SquadHUD      | GameObject    |  No   |
+| HealthNumber  | GameObject    |  No   |
+
 
 Data Container
 ------
 The game object holding this script also needs a Data Container with two strings using these IDs:
-  - hudName
-  - hudVersion
+| Entry Name    | TargetType  | Default Value |
+| ------------- |:-------------:| -----:|
+| hudName       | String  | - |
+| hudVersion    | String  | - |
+
+It will be up to you how you handle versioning.
