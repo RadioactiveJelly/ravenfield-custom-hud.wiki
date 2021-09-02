@@ -1,4 +1,4 @@
-Before you go to the scripts, first let's get started on how to create a basic set up for creating a new HUD. It's important to note that this assumes you're somewhat familiar with modding in Ravenfield already, and are also somewhat familiar with how setting up Scripted Behaviours work. I'm also assuming you're somewhat familiar with Unity's UI system. **This is not a tutorial for either of those.**
+Before you go to the scripts, first let's get started on how to create a basic set up for creating a new HUD. It's important to note that this assumes you're somewhat familiar with setting up mutators and have some familiarity with Unity's UI system. **This wiki is not a tutorial for either of those things.** 
 
 Helpful Tips
 =====
