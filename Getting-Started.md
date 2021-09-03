@@ -1,5 +1,7 @@
 Before you go to the scripts, first let's get started on how to create a basic set up for creating a new HUD. It's important to note that this assumes you're somewhat familiar with setting up mutators and have some familiarity with Unity's UI system. **This wiki is not a tutorial for either of those things.** 
 
+This wiki also isn't a Ravenscript tutorial, and is mainly for helping those who want to use these scripts for HUD creation without ever touching the code side of things.
+
 Helpful Tips
 =====
 In order to make sure you're dragging the right component into a Scripted Behaviour's targets, I highly suggest you open a second inspector window.
