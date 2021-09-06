@@ -5,7 +5,7 @@ Targets
 | TargetName    | TargetType    | Required? |
 | ------------- |:-------------:| -----:|
 | Compass       | GameObject    |  Yes  |
-| NorthText     | GameObject    |  Yes (**If using team colors**)   |
+| NorthText     | Text          |  Yes (**If using team colors**)   |
 
 Data Container
 -----
