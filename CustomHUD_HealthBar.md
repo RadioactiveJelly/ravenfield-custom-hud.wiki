@@ -8,3 +8,4 @@ Targets
 | healthBar     | Image         |  Yes  |
 | animator      | Animator      |  No   |
 | redFlash      | Image         |  No   |
+| Canvas        | Canvas        |  Yes  |
