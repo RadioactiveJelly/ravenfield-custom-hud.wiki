@@ -5,3 +5,4 @@ Targets
 | TargetName    | TargetType    | Required? |
 | ------------- |:-------------:| -----:|
 | healthText    | Text          |  Yes  |
+| Canvas        | Canvas        |  Yes  |
